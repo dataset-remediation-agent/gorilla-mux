@@ -14,6 +14,7 @@ import (
 	"regexp"
 )
 
+
 var (
 	// ErrMethodMismatch is returned when the method in the request does not match
 	// the method defined against the route.
